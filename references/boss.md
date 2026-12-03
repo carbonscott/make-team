@@ -138,6 +138,8 @@ Record the decision and the reason in the ledger's `decision` and `thought`.
    harness/boss.sh messages. Print anything flagged.
 3. [result_step]
 4. harness/py harness/report.py -o .team/[slug].report.html
+   Then run harness/boss.sh status and keep its time-left minutes for the
+   final LEDGER digest: status cannot run once the run is archived.
 5. ./teardown.sh --archive (the file lands beside the work directory, in
    .team/). Print its `archived:` line.
 6. Print the proof for every done_when item, the complete claims file via
