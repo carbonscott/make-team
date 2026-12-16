@@ -1,4 +1,14 @@
-# make-team
+# make-team — retired
+
+**Retired on 2026-12-16.** make-team is no longer maintained: do not install it or start new campaigns with it.
+- For one session that scales up with subagents under `/goal`, use [`/make-goal`](https://github.com/carbonscott/make-goal).
+- For a team of sandboxed agents run by a boss, use [`/tmux-agent-team`](https://github.com/carbonscott/tmux-agent-team), which now plans a run through make-goal's interview pages.
+
+Its one distinctive part, a boss forced into the `/goal` loop, was dropped: tmux-agent-team's boss follows the runbook, bounded by the run's time budget. The rest of this page describes make-team as it was, for the record.
+
+---
+
+## What make-team was
 
 A [Claude Code](https://claude.com/claude-code) skill that turns a rough goal into a **campaign for a tmux agent team**: a contract for Claude Code's `/goal` loop in which the looping agent is the *boss* of a team, and the team does the work.
 
